@@ -1,13 +1,13 @@
-Welcome to the Namarket wiki!
-git log --all --oneline //логи инфа по всей истории
+# Welcome to the Namarket wiki!
+# git log --all --oneline //логи инфа по всей истории
 
-git checkout main //возвращает к последнему коммиту
+# git checkout main //возвращает к последнему коммиту
 
-git checkout хэш коммита //переходим на коммит
+# git checkout хэш коммита //переходим на коммит
 
-git commit -m  "имя коммита" //создаем коммит
+# git commit -m  "имя коммита" //создаем коммит
 
-# # git add -A //добавляем все файлы в отслеживаемые
+# git add -A //добавляем все файлы в отслеживаемые
 
 # git status //проверяем статус файлов в репозитории
 
